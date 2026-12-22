@@ -1,0 +1,97 @@
+id	surface	reading	category	course	keys	picks
+g001	オッケー、了解！	おっけーりょうかい	reply	1	okke-、ryoukai！	
+g002	ありがとう、助かる！	ありがとうたすかる	reply	1	arigatou、tasukaru！	
+g003	今日って何時に帰ってくる？	きょうってなんじにかえってくる	chat	1	kyouttenanjinikaettekuru？	帰って
+g004	駅に着いたら連絡してね	えきについたられんらくしてね	chat	1	ekinitsuitararenrakushitene	着いたら
+g005	承知いたしました。	しょうちいたしました	polite	1	shouchiitashimashita。	
+g006	ご確認のほど、よろしくお願いいたします	ごかくにんのほどよろしくおねがいいたします	polite	1	gokakuninnnohodo、yoroshikuonegaiitashimasu	
+g007	渋谷 ラーメン おすすめ	しぶやらーめんおすすめ	search	1	shibuya ra-men osusume	
+g008	明日は9時に駅前で集合です	あしたはくじにえきまえでしゅうごうです	schedule	1	ashitaha9jiniekimaedeshuugoudesu	
+g009	会費は3000円、当日払いです	かいひはさんぜんえんとうじつばらいです	schedule	1	kaihiha3000en、toujitsubaraidesu	
+g010	Wi-Fiにつながらない	わいふぁいにつながらない	mixed	1	{Wi-Fi}nitsunagaranai	
+g011	大阪駅の中央口で待ってます	おおさかえきのちゅうおうぐちでまってます	names	1	oosakaekinochuuouguchidemattemasu	
+g012	今日は雨が降るので傘を持っていったほうがいいよ	きょうはあめがふるのでかさをもっていったほうがいいよ	long	1	kyouhaamegafurunodekasawomotteittahougaiiyo	降る
+g013	おはよう！今日もよろしく	おはようきょうもよろしく	reply	2	ohayou！kyoumoyoroshiku	
+g014	いいね、それにしよう	いいねそれにしよう	reply	2	iine、sorenishiyou	
+g015	明日の朝、ゴミ出しお願い	あしたのあさごみだしおねがい	chat	2	ashitanoasa、gomidashionegai	
+g016	今から向かうね、10分くらいで着く	いまからむかうねじゅっぷんくらいでつく	chat	2	imakaramukaune、10funkuraidetsuku	着く
+g017	資料の構成を見直しました	しりょうのこうせいをみなおしました	polite	2	shiryounokouseiwominaoshimashita	構成
+g018	申し込み期間は今月末までです	もうしこみきかんはこんげつまつまでです	polite	2	moushikomikikanhakongetsumatsumadedesu	期間
+g019	カレー 作り方 簡単	かれーつくりかたかんたん	search	2	kare- tsukurikata kantan	
+g020	12月24日の夜は空いてる？	じゅうにがつにじゅうよっかのよるはあいてる	schedule	2	12gatsu24nichinoyoruhaaiteru？	空いてる
+g021	打ち合わせは15時30分からに変更です	うちあわせはじゅうごじさんじゅっぷんからにへんこうです	schedule	2	uchiawaseha15ji30funkaranihenkoudesu	
+g022	LINEで送っておくね	らいんでおくっておくね	mixed	2	{LINE}deokutteokune	送って
+g023	佐藤さんにもよろしく伝えてください	さとうさんにもよろしくつたえてください	names	2	satousannnimoyoroshikutsutaetekudasai	
+g024	来週の金曜日までに企画書の最終版を送ってもらえますか	らいしゅうのきんようびまでにきかくしょのさいしゅうばんをおくってもらえますか	long	2	raishuunokinnyoubimadenikikakushonosaishuubanwookuttemoraemasuka	
+g025	大丈夫だよ、気にしないで	だいじょうぶだよきにしないで	reply	3	daijoubudayo、kinishinaide	
+g026	おめでとう！よかったね	おめでとうよかったね	reply	3	omedetou！yokattane	
+g027	さっき送った写真見た？	さっきおくったしゃしんみた	chat	3	sakkiokuttashashinmita？	
+g028	雨降ってるから傘持っていきなよ	あめふってるからかさもっていきなよ	chat	3	amefutterukarakasamotteikinayo	
+g029	お手数ですが、ご返信ください	おてすうですがごへんしんください	polite	3	otesuudesuga、gohenshinkudasai	
+g030	本日はお時間をいただきありがとうございました	ほんじつはおじかんをいただきありがとうございました	polite	3	honjitsuhaojikanwoitadakiarigatougozaimashita	
+g031	新宿駅 行き方	しんじゅくえきいきかた	search	3	shinjukueki ikikata	
+g032	ケーキ代は1200円でした	けーきだいはせんにひゃくえんでした	schedule	3	ke-kidaiha1200endeshita	
+g033	新幹線は8時12分発です	しんかんせんははちじじゅうにふんはつです	schedule	3	shinkansenha8ji12funhatsudesu	
+g034	Zoomの画面をシェアします	ずーむのがめんをしぇあします	mixed	3	{Zoom}nogamenwosheashimasu	
+g035	名古屋の手羽先が食べたい	なごやのてばさきがたべたい	names	3	nagoyanotebasakigatabetai	
+g036	子供が熱を出したので今日はお迎えに少し遅れます	こどもがねつをだしたのできょうはおむかえにすこしおくれます	long	3	kodomoganetsuwodashitanodekyouhaomukaenisukoshiokuremasu	遅れます
+g037	ごめん、今気づいた	ごめんいまきづいた	reply	4	gomen、imakiduita	
+g038	うん、わかった	うんわかった	reply	4	un、wakatta	
+g039	週末どこか出かけない？	しゅうまつどこかでかけない	chat	4	shuumatsudokokadekakenai？	
+g040	その店、前から行ってみたかった	そのみせまえからいってみたかった	chat	4	sonomise、maekaraittemitakatta	行って
+g041	念のため、再送いたします	ねんのためさいそういたします	polite	4	nennnotame、saisouitashimasu	
+g042	打ち合わせの日程を調整させてください	うちあわせのにっていをちょうせいさせてください	polite	4	uchiawasenonitteiwochouseisasetekudasai	
+g043	明日 天気 東京	あしたてんきとうきょう	search	4	ashita tenki toukyou	
+g044	締め切りは11月30日の17時です	しめきりはじゅういちがつさんじゅうにちのじゅうしちじです	schedule	4	shimekiriha11gatsu30nichino17jidesu	
+g045	卵を2パック買ってきて	たまごをにぱっくかってきて	schedule	4	tamagowo2pakkukattekite	
+g046	Excelのファイルが開けない	えくせるのふぁいるがひらけない	mixed	4	{Excel}nofairugahirakenai	開けない
+g047	京都タワーの近くに泊まります	きょうとたわーのちかくにとまります	names	4	kyoutotawa-nochikakunitomarimasu	泊まります
+g048	駅前の新しいパン屋さん、思ったより安くておいしかった	えきまえのあたらしいぱんやさんおもったよりやすくておいしかった	long	4	ekimaenoatarashiipannyasan、omottayoriyasukuteoishikatta	
+g049	ありがとう、また今度ね	ありがとうまたこんどね	reply	5	arigatou、matakondone	
+g050	了解、すぐ行くね	りょうかいすぐいくね	reply	5	ryoukai、suguikune	
+g051	ティッシュがもうないから買ってきて	てぃっしゅがもうないからかってきて	chat	5	thisshugamounaikarakattekite	
+g052	帰りにスーパー寄ってくれる？	かえりにすーぱーよってくれる	chat	5	kaerinisu-pa-yottekureru？	
+g053	近々またご連絡いたします	ちかぢかまたごれんらくいたします	polite	5	chikadikamatagorenrakuitashimasu	
+g054	原稿の校正をお願いします	げんこうのこうせいをおねがいします	polite	5	genkounokouseiwoonegaishimasu	校正
+g055	近くの病院 土曜日	ちかくのびょういんどようび	search	5	chikakunobyouin doyoubi	
+g056	3人で予約しました	さんにんでよやくしました	schedule	5	3nindeyoyakushimashita	
+g057	来週の水曜、19時からでどう？	らいしゅうのすいようじゅうくじからでどう	schedule	5	raishuunosuiyou、19jikaradedou？	
+g058	QRコードで払えます	きゅーあーるこーどではらえます	mixed	5	{QR}ko-dodeharaemasu	
+g059	ディズニーランドの年パス買った	でぃずにーらんどのねんぱすかった	names	5	dhizuni-randononenpasukatta	
+g060	会議の議事録をまとめたので時間があるときに確認してください	かいぎのぎじろくをまとめたのでじかんがあるときにかくにんしてください	long	5	kaiginogijirokuwomatometanodejikangaarutokinikakuninshitekudasai	
+g061	ちょっと待ってて、すぐ返す	ちょっとまっててすぐかえす	reply	6	chottomattete、sugukaesu	返す
+g062	そうなんだ、知らなかった	そうなんだしらなかった	reply	6	sounanda、shiranakatta	
+g063	ちょっと風邪っぽいかも	ちょっとかぜっぽいかも	chat	6	chottokazeppoikamo	風邪
+g064	来週の土曜日、空いてる？	らいしゅうのどようびあいてる	chat	6	raishuunodoyoubi、aiteru？	空いてる
+g065	ご不明な点があればお知らせください	ごふめいなてんがあればおしらせください	polite	6	gofumeinatengaarebaoshirasekudasai	
+g066	来週以降でご都合のよい日はありますか	らいしゅういこうでごつごうのよいひはありますか	polite	6	raishuuikoudegotsugounoyoihihaarimasuka	以降
+g067	確定申告 期限	かくていしんこくきげん	search	6	kakuteishinkoku kigen	期限
+g068	駐車場は1時間300円です	ちゅうしゃじょうはいちじかんさんびゃくえんです	schedule	6	chuushajouha1jikan300endesu	
+g069	4月1日から新しい部署です	しがつついたちからあたらしいぶしょです	schedule	6	4gatsu1nichikaraatarashiibushodesu	
+g070	iPhoneのバッテリーがすぐ減る	あいふぉんのばってりーがすぐへる	mixed	6	{iPhone}nobatteri-gasuguheru	
+g071	鈴木先生の授業は休講です	すずきせんせいのじゅぎょうはきゅうこうです	names	6	suzukisenseinojugyouhakyuukoudesu	休講
+g072	引っ越しの手続きが終わったら新しい住所を送りますね	ひっこしのてつづきがおわったらあたらしいじゅうしょをおくりますね	long	6	hikkoshinotetsudukigaowattaraatarashiijuushowookurimasune	
+g073	ほんとに？すごいじゃん	ほんとにすごいじゃん	reply	7	hontoni？sugoijan	
+g074	おやすみ、また明日	おやすみまたあした	reply	7	oyasumi、mataashita	
+g075	もう少しで終わるから待ってて	もうすこしでおわるからまってて	chat	7	mousukoshideowarukaramattete	
+g076	冷蔵庫のゼリー食べていい？	れいぞうこのぜりーたべていい	chat	7	reizoukonozeri-tabeteii？	
+g077	大変申し訳ございません	たいへんもうしわけございません	polite	7	taihenmoushiwakegozaimasen	
+g078	担当者に確認して折り返します	たんとうしゃにかくにんしておりかえします	polite	7	tantoushanikakuninshiteorikaeshimasu	
+g079	Netflix おすすめ 映画	ねっとふりっくすおすすめえいが	search	7	{Netflix} osusume eiga	
+g080	お昼は12時半ごろになります	おひるはじゅうにじはんごろになります	schedule	7	ohiruha12jihangoroninarimasu	
+g081	合計で5点、6500円です	ごうけいでごてんろくせんごひゃくえんです	schedule	7	goukeide5ten、6500endesu	
+g082	Slackのチャンネルに入ってください	すらっくのちゃんねるにはいってください	mixed	7	{Slack}nochannnerunihaittekudasai	
+g083	福岡から札幌まで飛行機で行く	ふくおかからさっぽろまでひこうきでいく	names	7	fukuokakarasapporomadehikoukideiku	
+g084	先週借りた本、来週返すのでもう少し待っててください	せんしゅうかりたほんらいしゅうかえすのでもうすこしまっててください	long	7	senshuukaritahon、raishuukaesunodemousukoshimattetekudasai	返す
+g085	さすが！やっぱり頼りになる	さすがやっぱりたよりになる	reply	8	sasuga！yapparitayorininaru	
+g086	ごめんね、遅れます	ごめんねおくれます	reply	8	gomennne、okuremasu	遅れます
+g087	Amazonで頼んだ荷物が届いたよ	あまぞんでたのんだにもつがとどいたよ	chat	8	{Amazon}detanondanimotsugatodoitayo	
+g088	今電車の中だから後でかけるね	いまでんしゃのなかだからあとでかけるね	chat	8	imadenshanonakadakaraatodekakerune	
+g089	会議室を予約しておきました	かいぎしつをよやくしておきました	polite	8	kaigishitsuwoyoyakushiteokimashita	
+g090	ご提案の内容で進めさせていただきます	ごていあんのないようですすめさせていただきます	polite	8	goteiannnonaiyoudesusumesaseteitadakimasu	
+g091	映画 上映時間 今日	えいがじょうえいじかんきょう	search	8	eiga joueijikan kyou	
+g092	電池が残り10%しかない	でんちがのこりじゅっぱーせんとしかない	schedule	8	denchiganokori10%shikanai	
+g093	2026年の目標は月に4冊読むこと	にせんにじゅうろくねんのもくひょうはつきによんさつよむこと	schedule	8	2026nennnomokuhyouhatsukini4satsuyomukoto	
+g094	ヴィーガン向けのメニューはありますか	ゔぃーがんむけのめにゅーはありますか	mixed	8	vi-ganmukenomenyu-haarimasuka	
+g095	横浜の中華街で待ち合わせしよう	よこはまのちゅうかがいでまちあわせしよう	names	8	yokohamanochuukagaidemachiawaseshiyou	
+g096	パソコンの調子が悪いので新しいコンピューターを探しています	ぱそこんのちょうしがわるいのであたらしいこんぴゅーたーをさがしています	long	8	pasokonnnochoushigawaruinodeatarashiikonpyu-ta-wosagashiteimasu	

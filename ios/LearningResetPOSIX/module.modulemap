@@ -1,0 +1,4 @@
+module LearningResetPOSIX {
+    header "learning_reset_posix.h"
+    export *
+}

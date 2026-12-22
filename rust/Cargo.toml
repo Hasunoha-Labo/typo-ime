@@ -1,0 +1,19 @@
+[workspace]
+resolver = "3"
+members = ["typo-ime", "typo-ime-c", "typo-ime-cli"]
+
+[workspace.dependencies]
+typo-ime = { path = "typo-ime" }
+serde = { version = "1.0", features = ["derive", "rc"] }
+serde_json = "1.0"
+
+[profile.release]
+lto = true
+codegen-units = 1
+
+# One optimized build serves the tests, lint-prose, the lexicon and ios-test; unoptimized, the
+# parity test would take minutes. Release, with LTO, is for the phone and the latency in eval
+# reports. Line tables keep file and line in panics at less compile time than full debug info.
+[profile.dev]
+opt-level = 3
+debug = "line-tables-only"

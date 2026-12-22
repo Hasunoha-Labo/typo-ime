@@ -1,0 +1,24 @@
+// Settings shared by every target. Values that belong to one Mac or one Apple account (team,
+// bundle ID, App Store Connect key) go in Local.xcconfig next to this file, which git ignores.
+
+TYPO_BUNDLE_ID = local.ime-poc.typoime
+TYPO_TEAM =
+
+#include? "Local.xcconfig"
+
+IPHONEOS_DEPLOYMENT_TARGET = 27.0
+TARGETED_DEVICE_FAMILY = 1
+SWIFT_VERSION = 5.0
+DEVELOPMENT_TEAM = $(TYPO_TEAM)
+CODE_SIGN_STYLE = Automatic
+MARKETING_VERSION = 0.1
+CURRENT_PROJECT_VERSION = 1
+GENERATE_INFOPLIST_FILE = YES
+COPY_PHASE_STRIP = NO
+
+// The decoder: rust/typo-ime-c as a static library, which `just ios-rust` builds for each SDK.
+SWIFT_INCLUDE_PATHS = $(inherited) $(SRCROOT)/TypoIMEFFI $(SRCROOT)/LearningResetPOSIX
+LIBRARY_SEARCH_PATHS[sdk=iphoneos*] = $(inherited) $(SRCROOT)/../rust/target/aarch64-apple-ios/release
+LIBRARY_SEARCH_PATHS[sdk=iphonesimulator*] = $(inherited) $(SRCROOT)/../rust/target/aarch64-apple-ios-sim/release
+// The library is built for Apple silicon simulators only.
+EXCLUDED_ARCHS[sdk=iphonesimulator*] = x86_64

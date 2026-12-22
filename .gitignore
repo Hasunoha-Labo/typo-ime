@@ -1,0 +1,12 @@
+/data/
+/reports/runs/
+/reports/look-*
+/node_modules/
+/.claude/
+/ios/Local.xcconfig
+xcuserdata/
+*.xcuserstate
+/ios/build/
+/ios/.build/
+/ios/KeyboardTests/romaji_cases.json
+/rust/target/

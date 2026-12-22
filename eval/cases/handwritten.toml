@@ -1,0 +1,1400 @@
+# Hand-written assertion cases for eval/run_eval.py. keys is the typed romaji.
+#
+# must_fix         reading must be among the first top_n candidates, ideally first. intended is
+#                  the romaji the typist meant; errors lists the kinds, one entry per error.
+# must_not_change  correct input; auto_apply must not fire. reading is what the keys compose to.
+# ambiguous        auto_apply must not fire. alternatives are the plausible intents, typed first.
+# incomplete       final = false; pending must stay as typed and auto_apply must not fire.
+#                  reading is the composed part before pending.
+# english          a word typed on purpose in Latin letters, at the key centers; surface must be
+#                  among the first top_n candidates and auto_apply must not fire.
+# english_typo     the same with a typo or two; the keys as typed (surface) must be among the
+#                  first top_n and auto_apply must not fire. intended is the word meant.
+# both             romaji that also spells an English word; the Japanese reading must stay first,
+#                  the English form must be among the first top_n, and auto_apply must not fire.
+# deliberate       a name typed on purpose in Latin letters that the English word list lacks and
+#                  the romaji table does not compose; the keys as typed must come first and
+#                  auto_apply must not fire. source says where the name was taken from.
+
+[[must_fix]]
+id = "fix-yoroshiku"
+keys = "yoroshikuonehaidmaus"
+final = true
+intended = "yoroshikuonegaishimasu"
+reading = "よろしくおねがいします"
+surface = "よろしくお願いします"
+top_n = 3
+errors = ["substitution", "substitution", "omission", "omission", "transposition"]
+note = "g>h, s>d, hi dropped, su>us"
+
+[[must_fix]]
+id = "fix-otsukare"
+keys = "otsukaresanadesy"
+final = true
+intended = "otsukaresamadesu"
+reading = "おつかれさまです"
+surface = "お疲れ様です"
+top_n = 3
+errors = ["substitution", "substitution"]
+note = "m>n, u>y"
+
+[[must_fix]]
+id = "fix-hima"
+keys = "asitahahimafesuk"
+final = true
+intended = "asitahahimadesuka"
+reading = "あしたはひまですか"
+surface = "明日は暇ですか"
+top_n = 3
+errors = ["substitution", "omission"]
+note = "d>f, final a dropped"
+
+[[must_fix]]
+id = "fix-ryoukai"
+keys = "ryokaishimahsita"
+final = true
+intended = "ryoukaishimashita"
+reading = "りょうかいしました"
+surface = "了解しました"
+top_n = 3
+errors = ["omission", "transposition"]
+note = "long-vowel u dropped, sh>hs"
+
+[[must_fix]]
+id = "fix-chotto"
+keys = "chotomattere"
+final = true
+intended = "chottomattete"
+reading = "ちょっとまってて"
+surface = "ちょっと待ってて"
+top_n = 3
+errors = ["omission", "substitution"]
+note = "sokuon t dropped, t>r"
+
+[[must_fix]]
+id = "fix-imadoko"
+keys = "imadikoniirunp"
+final = true
+intended = "imadokoniiruno"
+reading = "いまどこにいるの"
+surface = "今どこにいるの"
+top_n = 3
+errors = ["substitution", "substitution"]
+note = "o>i, o>p"
+
+[[must_fix]]
+id = "fix-kyouha"
+keys = "kyouhaarigaougozainshita"
+final = true
+intended = "kyouhaarigatougozaimashita"
+reading = "きょうはありがとうございました"
+surface = "今日はありがとうございました"
+top_n = 3
+errors = ["omission", "substitution", "omission"]
+note = "t dropped, m>n, a dropped"
+
+[[must_fix]]
+id = "fix-sukoshi"
+keys = "sukoshjiokureamsu"
+final = true
+intended = "sukoshiokuremasu"
+reading = "すこしおくれます"
+surface = "少し遅れます"
+top_n = 3
+errors = ["insertion", "transposition"]
+note = "j hit with h, ma>am"
+
+[[must_fix]]
+id = "fix-tsuitara"
+keys = "ienitsuitarsrenrkushimasu"
+final = true
+intended = "ienitsuitararenrakushimasu"
+reading = "いえについたられんらくします"
+surface = "家に着いたら連絡します"
+top_n = 3
+errors = ["substitution", "omission"]
+note = "a>s, a of raku dropped"
+
+[[must_fix]]
+id = "fix-tanjoubi"
+keys = "otabjoubiomedetoi"
+final = true
+intended = "otanjoubiomedetou"
+reading = "おたんじょうびおめでとう"
+surface = "お誕生日おめでとう"
+top_n = 3
+errors = ["substitution", "substitution"]
+note = "n>b, u>i"
+
+[[must_fix]]
+id = "fix-shiryou"
+keys = "ashitanokaigonoshiryo"
+final = true
+intended = "ashitanokaiginoshiryou"
+reading = "あしたのかいぎのしりょう"
+surface = "明日の会議の資料"
+top_n = 3
+errors = ["substitution", "omission"]
+note = "i>o turns 会議 into the real word 介護, long-vowel u dropped"
+
+[[must_fix]]
+id = "fix-denwa"
+keys = "drnwashitemoi"
+final = true
+intended = "denwashitemoii"
+reading = "でんわしてもいい"
+surface = "電話してもいい"
+top_n = 3
+errors = ["substitution", "omission"]
+note = "e>r, final i dropped"
+
+[[must_fix]]
+id = "fix-kaeru"
+keys = "kaeunoosokunatu"
+final = true
+intended = "kaerunoosokunaru"
+reading = "かえるのおそくなる"
+surface = "帰るの遅くなる"
+top_n = 3
+errors = ["omission", "substitution"]
+note = "r dropped, r>t"
+
+[[must_fix]]
+id = "fix-nanji"
+keys = "nanjgaoi"
+final = true
+intended = "nanjigaii"
+reading = "なんじがいい"
+surface = "何時がいい"
+top_n = 3
+errors = ["omission", "substitution"]
+note = "i dropped, i>o"
+
+[[must_fix]]
+id = "fix-tanoshimi"
+keys = "tanoshkminishiteu"
+final = true
+intended = "tanoshiminishiteru"
+reading = "たのしみにしてる"
+surface = "楽しみにしてる"
+top_n = 3
+errors = ["substitution", "omission"]
+note = "i>k from the row below, r dropped"
+
+[[must_fix]]
+id = "fix-onegai"
+keys = "onegiashimasu"
+final = true
+intended = "onegaishimasu"
+reading = "おねがいします"
+surface = "お願いします"
+top_n = 3
+errors = ["transposition"]
+note = "ai>ia"
+
+[[must_fix]]
+id = "fix-arigatou"
+keys = "arigatoi"
+final = true
+intended = "arigatou"
+reading = "ありがとう"
+surface = "ありがとう"
+top_n = 3
+errors = ["substitution"]
+note = "u>i"
+
+[[must_fix]]
+id = "fix-wakatta"
+keys = "wakata"
+final = true
+intended = "wakatta"
+reading = "わかった"
+surface = "分かった"
+top_n = 3
+errors = ["omission"]
+note = "sokuon t dropped"
+
+[[must_fix]]
+id = "fix-mat"
+keys = "mat"
+final = true
+intended = "mata"
+reading = "また"
+top_n = 1
+errors = ["omission"]
+note = "a dropped; mat is also an English word"
+
+[[must_fix]]
+id = "fix-des"
+keys = "des"
+final = true
+intended = "desu"
+reading = "です"
+top_n = 1
+errors = ["omission"]
+note = "u dropped"
+
+[[must_fix]]
+id = "fix-mas"
+keys = "mas"
+final = true
+intended = "masu"
+reading = "ます"
+top_n = 1
+errors = ["omission"]
+note = "u dropped"
+
+[[must_fix]]
+id = "fix-hit"
+keys = "hit"
+final = true
+intended = "hito"
+reading = "ひと"
+top_n = 1
+errors = ["omission"]
+note = "o dropped; hit is also an English word"
+
+[[must_fix]]
+id = "fix-kit"
+keys = "kit"
+final = true
+intended = "kita"
+reading = "きた"
+top_n = 1
+errors = ["omission"]
+note = "a dropped; kit is also an English word"
+
+[[must_fix]]
+id = "fix-tab"
+keys = "tab"
+final = true
+intended = "tabe"
+reading = "たべ"
+top_n = 1
+errors = ["omission"]
+note = "e dropped; tab is also an English word"
+
+[[must_not_change]]
+id = "keep-shinbun"
+keys = "shinbun"
+final = true
+reading = "しんぶん"
+note = "single n before b and at the end"
+
+[[must_not_change]]
+id = "keep-sinbunn"
+keys = "sinbunn"
+final = true
+reading = "しんぶん"
+note = "si and a final nn"
+
+[[must_not_change]]
+id = "keep-tukau"
+keys = "tukau"
+final = true
+reading = "つかう"
+note = "tu for つ"
+
+[[must_not_change]]
+id = "keep-tsukau"
+keys = "tsukau"
+final = true
+reading = "つかう"
+
+[[must_not_change]]
+id = "keep-hon"
+keys = "hon"
+final = true
+reading = "ほん"
+note = "single final n"
+
+[[must_not_change]]
+id = "keep-honn"
+keys = "honn"
+final = true
+reading = "ほん"
+
+[[must_not_change]]
+id = "keep-konnnichiha"
+keys = "konnnichiha"
+final = true
+reading = "こんにちは"
+note = "nn then ni"
+
+[[must_not_change]]
+id = "keep-tanin"
+keys = "tanin"
+final = true
+reading = "たにん"
+note = "他人, must not become たんにん"
+
+[[must_not_change]]
+id = "keep-kinyuu"
+keys = "kinyuu"
+final = true
+reading = "きにゅう"
+note = "記入, must not become きんゆう"
+
+[[must_not_change]]
+id = "keep-kitte"
+keys = "kitte"
+final = true
+reading = "きって"
+note = "sokuon"
+
+[[must_not_change]]
+id = "keep-gakkou"
+keys = "gakkou"
+final = true
+reading = "がっこう"
+
+[[must_not_change]]
+id = "keep-zutto"
+keys = "zutto"
+final = true
+reading = "ずっと"
+
+[[must_not_change]]
+id = "keep-matcha"
+keys = "matcha"
+final = true
+reading = "まっちゃ"
+note = "tch spelling"
+
+[[must_not_change]]
+id = "keep-maccha"
+keys = "maccha"
+final = true
+reading = "まっちゃ"
+note = "cch spelling"
+
+[[must_not_change]]
+id = "keep-axtu"
+keys = "axtu"
+final = true
+reading = "あっ"
+note = "standalone small tsu"
+
+[[must_not_change]]
+id = "keep-ramen"
+keys = "ra-men"
+final = true
+reading = "らーめん"
+note = "long vowel mark and final n"
+
+[[must_not_change]]
+id = "keep-coffee"
+keys = "ko-hi-"
+final = true
+reading = "こーひー"
+
+[[must_not_change]]
+id = "keep-zyugyou"
+keys = "zyugyou"
+final = true
+reading = "じゅぎょう"
+note = "zy for じゅ"
+
+[[must_not_change]]
+id = "keep-jugyou"
+keys = "jugyou"
+final = true
+reading = "じゅぎょう"
+
+[[must_not_change]]
+id = "keep-tyotto"
+keys = "tyotto"
+final = true
+reading = "ちょっと"
+note = "ty for ちょ"
+
+[[must_not_change]]
+id = "keep-huku"
+keys = "huku"
+final = true
+reading = "ふく"
+note = "hu for ふ"
+
+[[must_not_change]]
+id = "keep-zenzen"
+keys = "zenzen"
+final = true
+reading = "ぜんぜん"
+
+[[must_not_change]]
+id = "keep-annnai"
+keys = "annnai"
+final = true
+reading = "あんない"
+note = "nn then na"
+
+[[must_not_change]]
+id = "keep-kinou"
+keys = "kinou"
+final = true
+reading = "きのう"
+
+[[must_not_change]]
+id = "keep-yorosiku"
+keys = "yorosikuonegaisimasu"
+final = true
+reading = "よろしくおねがいします"
+note = "si throughout"
+
+[[must_not_change]]
+id = "keep-otukare"
+keys = "otukaresamadesu"
+final = true
+reading = "おつかれさまです"
+
+[[must_not_change]]
+id = "keep-kanozyo"
+keys = "kanozyo"
+final = true
+reading = "かのじょ"
+
+[[must_not_change]]
+id = "keep-tuduku"
+keys = "tuduku"
+final = true
+reading = "つづく"
+note = "du for づ"
+
+[[must_not_change]]
+id = "keep-kasawo"
+keys = "kasawokashite"
+final = true
+reading = "かさをかして"
+note = "wo particle"
+
+[[must_not_change]]
+id = "keep-ashitaame"
+keys = "ashitahaamedesu"
+final = true
+reading = "あしたはあめです"
+
+[[ambiguous]]
+id = "amb-kinoha"
+keys = "kinoha"
+final = true
+alternatives = ["きのは", "きのうは"]
+note = "木の葉 as typed, or 昨日は with u dropped"
+
+[[ambiguous]]
+id = "amb-kaigo"
+keys = "kaigo"
+final = true
+alternatives = ["かいご", "かいぎ"]
+note = "介護 as typed, or 会議 with o for i"
+
+[[ambiguous]]
+id = "amb-kite"
+keys = "kite"
+final = true
+alternatives = ["きて", "きって"]
+note = "来て as typed, or 切手 with t dropped"
+
+[[ambiguous]]
+id = "amb-ame"
+keys = "ame"
+final = true
+alternatives = ["あめ", "あね"]
+note = "m and n are neighbors"
+
+[[ambiguous]]
+id = "amb-kami"
+keys = "kami"
+final = true
+alternatives = ["かみ", "かに"]
+
+[[ambiguous]]
+id = "amb-mado"
+keys = "mado"
+final = true
+alternatives = ["まど", "など"]
+
+[[ambiguous]]
+id = "amb-kau"
+keys = "kau"
+final = true
+alternatives = ["かう", "かい"]
+note = "u and i are neighbors"
+
+[[ambiguous]]
+id = "amb-yoru"
+keys = "yoru"
+final = true
+alternatives = ["よる", "とる"]
+note = "y and t are neighbors"
+
+[[ambiguous]]
+id = "amb-ima"
+keys = "ima"
+final = true
+alternatives = ["いま", "うま"]
+
+[[ambiguous]]
+id = "amb-iku"
+keys = "iku"
+final = true
+alternatives = ["いく", "おく"]
+
+[[ambiguous]]
+id = "amb-osoi"
+keys = "osoi"
+final = true
+alternatives = ["おそい", "おしい"]
+note = "遅い or 惜しい, o and i are neighbors"
+
+[[ambiguous]]
+id = "amb-instagram"
+keys = "instagram"
+final = true
+alternatives = ["instagram", "いんすたぐらむ"]
+note = "Instagram, or インスタグラム with u and u dropped"
+
+[[ambiguous]]
+id = "amb-android"
+keys = "android"
+final = true
+alternatives = ["android", "あんどろいど"]
+note = "Android, or アンドロイド with o and o dropped"
+
+[[incomplete]]
+id = "inc-sh"
+keys = "yoroshikuonegaish"
+final = false
+reading = "よろしくおねがい"
+pending = "sh"
+
+[[incomplete]]
+id = "inc-n"
+keys = "ashitan"
+final = false
+reading = "あした"
+pending = "n"
+note = "could still become あしたに"
+
+[[incomplete]]
+id = "inc-n-word"
+keys = "shinbun"
+final = false
+reading = "しんぶ"
+pending = "n"
+
+[[incomplete]]
+id = "inc-kk"
+keys = "ikk"
+final = false
+reading = "いっ"
+pending = "k"
+
+[[incomplete]]
+id = "inc-t"
+keys = "mattet"
+final = false
+reading = "まって"
+pending = "t"
+
+[[incomplete]]
+id = "inc-ky"
+keys = "benky"
+final = false
+reading = "べん"
+pending = "ky"
+
+[[incomplete]]
+id = "inc-ts"
+keys = "kats"
+final = false
+reading = "か"
+pending = "ts"
+
+[[incomplete]]
+id = "inc-y"
+keys = "kinny"
+final = false
+reading = "きん"
+pending = "y"
+
+[[incomplete]]
+id = "inc-ch"
+keys = "kaich"
+final = false
+reading = "かい"
+pending = "ch"
+
+[[incomplete]]
+id = "inc-w"
+keys = "watashiw"
+final = false
+reading = "わたし"
+pending = "w"
+
+[[english]]
+id = "en-github"
+keys = "github"
+final = true
+surface = "GitHub"
+top_n = 1
+
+[[english]]
+id = "en-iphone"
+keys = "iphone"
+final = true
+surface = "iPhone"
+top_n = 1
+
+[[english]]
+id = "en-ipad"
+keys = "ipad"
+final = true
+surface = "iPad"
+top_n = 1
+
+[[english]]
+id = "en-docker"
+keys = "docker"
+final = true
+surface = "docker"
+top_n = 1
+
+[[english]]
+id = "en-zoom"
+keys = "zoom"
+final = true
+surface = "zoom"
+top_n = 1
+
+[[english]]
+id = "en-slack"
+keys = "slack"
+final = true
+surface = "slack"
+top_n = 1
+
+[[english]]
+id = "en-python"
+keys = "python"
+final = true
+surface = "python"
+top_n = 1
+
+[[english]]
+id = "en-google"
+keys = "google"
+final = true
+surface = "google"
+top_n = 1
+
+[[english]]
+id = "en-twitter"
+keys = "twitter"
+final = true
+surface = "twitter"
+top_n = 1
+
+[[english]]
+id = "en-netflix"
+keys = "netflix"
+final = true
+surface = "Netflix"
+top_n = 1
+
+[[english]]
+id = "en-linux"
+keys = "linux"
+final = true
+surface = "Linux"
+top_n = 1
+
+[[english]]
+id = "en-chatgpt"
+keys = "chatgpt"
+final = true
+surface = "ChatGPT"
+top_n = 1
+
+[[english]]
+id = "en-email"
+keys = "email"
+final = true
+surface = "email"
+top_n = 1
+
+[[english]]
+id = "en-thanks"
+keys = "thanks"
+final = true
+surface = "thanks"
+top_n = 1
+
+[[english]]
+id = "en-pdf"
+keys = "pdf"
+final = true
+surface = "PDF"
+top_n = 1
+
+[[english]]
+id = "en-url"
+keys = "url"
+final = true
+surface = "URL"
+top_n = 1
+
+[[english]]
+id = "en-word"
+keys = "word"
+final = true
+surface = "word"
+top_n = 1
+
+[[english]]
+id = "en-excel"
+keys = "excel"
+final = true
+surface = "excel"
+top_n = 1
+
+[[english]]
+id = "en-python-form"
+keys = "python"
+final = true
+surface = "Python"
+top_n = 3
+note = "the capitalized form follows the one typed"
+
+[[english]]
+id = "en-google-form"
+keys = "google"
+final = true
+surface = "Google"
+top_n = 3
+note = "the capitalized form follows the one typed"
+
+[[english]]
+id = "en-github-typing"
+keys = "github"
+final = false
+surface = "GitHub"
+top_n = 8
+note = "b is still pending"
+
+[[english]]
+id = "en-zoom-typing"
+keys = "zoom"
+final = false
+surface = "zoom"
+top_n = 8
+note = "m is still pending"
+
+[[english]]
+id = "en-docker-typing"
+keys = "docker"
+final = false
+surface = "docker"
+top_n = 8
+note = "r is still pending"
+
+[[english]]
+id = "en-pdf-typing"
+keys = "pdf"
+final = false
+surface = "PDF"
+top_n = 8
+note = "every key is still pending"
+
+[[english_typo]]
+id = "ent-github-1"
+keys = "gitjub"
+final = true
+surface = "gitjub"
+top_n = 3
+intended = "github"
+note = "h>j"
+
+[[english_typo]]
+id = "ent-iphone-1"
+keys = "iphpne"
+final = true
+surface = "iphpne"
+top_n = 3
+intended = "iphone"
+note = "o>p"
+
+[[english_typo]]
+id = "ent-docker-1"
+keys = "docler"
+final = true
+surface = "docler"
+top_n = 3
+intended = "docker"
+note = "k>l"
+
+[[english_typo]]
+id = "ent-zoom-1"
+keys = "zopm"
+final = true
+surface = "zopm"
+top_n = 3
+intended = "zoom"
+note = "o>p"
+
+[[english_typo]]
+id = "ent-slack-1"
+keys = "slsck"
+final = true
+surface = "slsck"
+top_n = 3
+intended = "slack"
+note = "a>s"
+
+[[english_typo]]
+id = "ent-python-1"
+keys = "pytjon"
+final = true
+surface = "pytjon"
+top_n = 3
+intended = "python"
+note = "h>j"
+
+[[english_typo]]
+id = "ent-google-1"
+keys = "goohle"
+final = true
+surface = "goohle"
+top_n = 3
+intended = "google"
+note = "g>h"
+
+[[english_typo]]
+id = "ent-twitter-1"
+keys = "twiyter"
+final = true
+surface = "twiyter"
+top_n = 3
+intended = "twitter"
+note = "t>y"
+
+[[english_typo]]
+id = "ent-netflix-1"
+keys = "netglix"
+final = true
+surface = "netglix"
+top_n = 3
+intended = "netflix"
+note = "f>g"
+
+[[english_typo]]
+id = "ent-instagram-1"
+keys = "instsgram"
+final = true
+surface = "instsgram"
+top_n = 3
+intended = "instagram"
+note = "a>s"
+
+[[english_typo]]
+id = "ent-windows-1"
+keys = "winfows"
+final = true
+surface = "winfows"
+top_n = 3
+intended = "windows"
+note = "d>f"
+
+[[english_typo]]
+id = "ent-linux-1"
+keys = "limux"
+final = true
+surface = "limux"
+top_n = 3
+intended = "linux"
+note = "n>m"
+
+[[english_typo]]
+id = "ent-chatgpt-1"
+keys = "chaygpt"
+final = true
+surface = "chaygpt"
+top_n = 3
+intended = "chatgpt"
+note = "t>y"
+
+[[english_typo]]
+id = "ent-email-1"
+keys = "emsil"
+final = true
+surface = "emsil"
+top_n = 3
+intended = "email"
+note = "a>s"
+
+[[english_typo]]
+id = "ent-thanks-1"
+keys = "thamks"
+final = true
+surface = "thamks"
+top_n = 3
+intended = "thanks"
+note = "n>m"
+
+[[english_typo]]
+id = "ent-pdf-1"
+keys = "pff"
+final = true
+surface = "pff"
+top_n = 3
+intended = "pdf"
+note = "d>f"
+
+[[english_typo]]
+id = "ent-url-1"
+keys = "utl"
+final = true
+surface = "utl"
+top_n = 3
+intended = "url"
+note = "r>t"
+
+[[english_typo]]
+id = "ent-word-1"
+keys = "wotd"
+final = true
+surface = "wotd"
+top_n = 3
+intended = "word"
+note = "r>t"
+
+[[english_typo]]
+id = "ent-excel-1"
+keys = "exvel"
+final = true
+surface = "exvel"
+top_n = 3
+intended = "excel"
+note = "c>v"
+
+[[english_typo]]
+id = "ent-github-2"
+keys = "gtjub"
+final = true
+surface = "gtjub"
+top_n = 3
+intended = "github"
+note = "i dropped, h>j"
+
+[[english_typo]]
+id = "ent-iphone-2"
+keys = "ihpne"
+final = true
+surface = "ihpne"
+top_n = 3
+intended = "iphone"
+note = "ph>hp, o dropped"
+
+[[english_typo]]
+id = "ent-docker-2"
+keys = "dcler"
+final = true
+surface = "dcler"
+top_n = 3
+intended = "docker"
+note = "o dropped, k>l"
+
+[[english_typo]]
+id = "ent-python-2"
+keys = "ptjon"
+final = true
+surface = "ptjon"
+top_n = 3
+intended = "python"
+note = "y dropped, h>j"
+
+[[english_typo]]
+id = "ent-google-2"
+keys = "gohle"
+final = true
+surface = "gohle"
+top_n = 3
+intended = "google"
+note = "o dropped, g>h"
+
+[[english_typo]]
+id = "ent-twitter-2"
+keys = "tiyter"
+final = true
+surface = "tiyter"
+top_n = 3
+intended = "twitter"
+note = "w dropped, t>y"
+
+[[english_typo]]
+id = "ent-netflix-2"
+keys = "ntglix"
+final = true
+surface = "ntglix"
+top_n = 3
+intended = "netflix"
+note = "e dropped, f>g"
+
+[[english_typo]]
+id = "ent-instagram-2"
+keys = "istsgram"
+final = true
+surface = "istsgram"
+top_n = 3
+intended = "instagram"
+note = "n dropped, a>s"
+
+[[english_typo]]
+id = "ent-windows-2"
+keys = "wnfows"
+final = true
+surface = "wnfows"
+top_n = 3
+intended = "windows"
+note = "i dropped, d>f"
+
+[[english_typo]]
+id = "ent-chatgpt-2"
+keys = "caygpt"
+final = true
+surface = "caygpt"
+top_n = 3
+intended = "chatgpt"
+note = "h dropped, t>y"
+
+[[english_typo]]
+id = "ent-thanks-2"
+keys = "tamks"
+final = true
+surface = "tamks"
+top_n = 3
+intended = "thanks"
+note = "h dropped, n>m"
+
+[[both]]
+id = "both-made"
+keys = "made"
+final = true
+reading = "まで"
+english = "made"
+top_n = 8
+
+[[both]]
+id = "both-same"
+keys = "same"
+final = true
+reading = "さめ"
+english = "same"
+top_n = 8
+
+[[both]]
+id = "both-sake"
+keys = "sake"
+final = true
+reading = "さけ"
+english = "sake"
+top_n = 8
+
+[[both]]
+id = "both-mate"
+keys = "mate"
+final = true
+reading = "まて"
+english = "mate"
+top_n = 8
+
+[[both]]
+id = "both-take"
+keys = "take"
+final = true
+reading = "たけ"
+english = "take"
+top_n = 8
+
+[[both]]
+id = "both-name"
+keys = "name"
+final = true
+reading = "なめ"
+english = "name"
+top_n = 8
+
+[[both]]
+id = "both-mine"
+keys = "mine"
+final = true
+reading = "みね"
+english = "mine"
+top_n = 8
+
+[[both]]
+id = "both-hide"
+keys = "hide"
+final = true
+reading = "ひで"
+english = "hide"
+top_n = 8
+
+[[both]]
+id = "both-tune"
+keys = "tune"
+final = true
+reading = "つね"
+english = "tune"
+top_n = 8
+
+[[both]]
+id = "both-amazon"
+keys = "amazon"
+final = true
+reading = "あまぞん"
+english = "amazon"
+top_n = 8
+
+[[both]]
+id = "both-youtube"
+keys = "youtube"
+final = true
+reading = "ようつべ"
+english = "YouTube"
+top_n = 8
+
+[[both]]
+id = "both-sushi"
+keys = "sushi"
+final = true
+reading = "すし"
+english = "sushi"
+top_n = 8
+
+[[both]]
+id = "both-anime"
+keys = "anime"
+final = true
+reading = "あにめ"
+english = "anime"
+top_n = 8
+
+[[both]]
+id = "both-java"
+keys = "java"
+final = true
+reading = "じゃゔぁ"
+english = "java"
+top_n = 8
+
+[[both]]
+id = "both-karaoke"
+keys = "karaoke"
+final = true
+reading = "からおけ"
+english = "karaoke"
+top_n = 8
+
+[[both]]
+id = "both-kimono"
+keys = "kimono"
+final = true
+reading = "きもの"
+english = "kimono"
+top_n = 8
+
+[[both]]
+id = "both-emoji"
+keys = "emoji"
+final = true
+reading = "えもじ"
+english = "emoji"
+top_n = 8
+
+[[both]]
+id = "both-manga"
+keys = "manga"
+final = true
+reading = "まんが"
+english = "manga"
+top_n = 8
+
+[[deliberate]]
+id = "del-zenz"
+keys = "zenz"
+final = true
+source = "named in the task"
+
+[[deliberate]]
+id = "del-pstack"
+keys = "pstack"
+final = true
+source = "named in the task"
+
+[[deliberate]]
+id = "del-mozc"
+keys = "mozc"
+final = true
+source = "named in the task"
+
+[[deliberate]]
+id = "del-anstream"
+keys = "anstream"
+final = true
+source = "rust/Cargo.lock"
+
+[[deliberate]]
+id = "del-anstyle"
+keys = "anstyle"
+final = true
+source = "rust/Cargo.lock"
+
+[[deliberate]]
+id = "del-bindgen"
+keys = "bindgen"
+final = true
+source = "rust/Cargo.lock"
+
+[[deliberate]]
+id = "del-bitflags"
+keys = "bitflags"
+final = true
+source = "rust/Cargo.lock"
+
+[[deliberate]]
+id = "del-cexpr"
+keys = "cexpr"
+final = true
+source = "rust/Cargo.lock"
+
+[[deliberate]]
+id = "del-cmake"
+keys = "cmake"
+final = true
+source = "rust/Cargo.lock"
+
+[[deliberate]]
+id = "del-colorchoice"
+keys = "colorchoice"
+final = true
+source = "rust/Cargo.lock"
+
+[[deliberate]]
+id = "del-cpufeatures"
+keys = "cpufeatures"
+final = true
+source = "rust/Cargo.lock"
+
+[[deliberate]]
+id = "del-fst"
+keys = "fst"
+final = true
+source = "rust/Cargo.lock"
+
+[[deliberate]]
+id = "del-getrandom"
+keys = "getrandom"
+final = true
+source = "rust/Cargo.lock"
+
+[[deliberate]]
+id = "del-hashbrown"
+keys = "hashbrown"
+final = true
+source = "rust/Cargo.lock"
+
+[[deliberate]]
+id = "del-indexmap"
+keys = "indexmap"
+final = true
+source = "rust/Cargo.lock"
+
+[[deliberate]]
+id = "del-itertools"
+keys = "itertools"
+final = true
+source = "rust/Cargo.lock"
+
+[[deliberate]]
+id = "del-jobserver"
+keys = "jobserver"
+final = true
+source = "rust/Cargo.lock"
+
+[[deliberate]]
+id = "del-libc"
+keys = "libc"
+final = true
+source = "rust/Cargo.lock"
+
+[[deliberate]]
+id = "del-libloading"
+keys = "libloading"
+final = true
+source = "rust/Cargo.lock"
+
+[[deliberate]]
+id = "del-memchr"
+keys = "memchr"
+final = true
+source = "rust/Cargo.lock"
+
+[[deliberate]]
+id = "del-nom"
+keys = "nom"
+final = true
+source = "rust/Cargo.lock"
+
+[[deliberate]]
+id = "del-prettyplease"
+keys = "prettyplease"
+final = true
+source = "rust/Cargo.lock"
+
+[[deliberate]]
+id = "del-serde"
+keys = "serde"
+final = true
+source = "rust/Cargo.lock"
+
+[[deliberate]]
+id = "del-shlex"
+keys = "shlex"
+final = true
+source = "rust/Cargo.lock"
+
+[[deliberate]]
+id = "del-strsim"
+keys = "strsim"
+final = true
+source = "rust/Cargo.lock"
+
+[[deliberate]]
+id = "del-thiserror"
+keys = "thiserror"
+final = true
+source = "rust/Cargo.lock"
+
+[[deliberate]]
+id = "del-toml"
+keys = "toml"
+final = true
+source = "rust/Cargo.lock"
+
+[[deliberate]]
+id = "del-typenum"
+keys = "typenum"
+final = true
+source = "rust/Cargo.lock"
+
+[[deliberate]]
+id = "del-walkdir"
+keys = "walkdir"
+final = true
+source = "rust/Cargo.lock"
+
+[[deliberate]]
+id = "del-zmij"
+keys = "zmij"
+final = true
+source = "rust/Cargo.lock"

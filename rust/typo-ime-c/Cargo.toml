@@ -1,0 +1,12 @@
+[package]
+name = "typo-ime-c"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "typo_ime_c"
+crate-type = ["staticlib"]
+
+[dependencies]
+typo-ime.workspace = true
+serde_json.workspace = true

@@ -1,0 +1,12 @@
+// The zenz probe ("Zenz on the phone" in docs/experiments.md): an app of its own, under its own
+// bundle ID, that `just ios-testflight` never archives.
+#include "../Config.xcconfig"
+
+// `cargo rustc -p typo-ime-cli --lib --features zenz --target aarch64-apple-ios --release
+// --crate-type staticlib` writes libtypo_ime_cli.a here; pass ZENZ_PROBE_LIB to xcodebuild for the
+// build without repacking.
+ZENZ_PROBE_LIB = $(SRCROOT)/../../rust/target/aarch64-apple-ios/release
+SWIFT_INCLUDE_PATHS = $(SRCROOT)/ZenzProbeFFI
+LIBRARY_SEARCH_PATHS[sdk=iphoneos*] = $(ZENZ_PROBE_LIB)
+OTHER_LDFLAGS = -ltypo_ime_cli -lc++ -liconv -framework Metal -framework MetalKit -framework Accelerate
+SUPPORTED_PLATFORMS = iphoneos

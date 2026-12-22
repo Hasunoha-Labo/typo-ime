@@ -1,0 +1,4 @@
+module ZenzProbeFFI {
+    header "zenz_probe.h"
+    export *
+}

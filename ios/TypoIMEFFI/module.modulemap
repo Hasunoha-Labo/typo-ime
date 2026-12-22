@@ -1,0 +1,7 @@
+module TypoIMEFFI {
+    header "typo_ime.h"
+    link "typo_ime_c"
+    // Rust's standard library uses it on Apple platforms.
+    link "iconv"
+    export *
+}

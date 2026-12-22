@@ -1,0 +1,2 @@
+# A final tab represents an empty field in the game scenarios.
+**/game.tsv whitespace=-blank-at-eol
